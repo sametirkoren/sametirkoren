@@ -1,30 +1,42 @@
-<h1 align="center">Hi 👋, I'm Samet</h1>
-<h3 align="center">I am a software developer trying to produce innovative and solution-oriented products on this path that has no end to learning.</h3>
+## Hi, I'm Samet
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sametirkoren&label=Profile%20views&color=0e75b6&style=flat" alt="sametirkoren" /> </p>
+Senior Software Developer at [Loodos](https://github.com/loodos) in Istanbul. I build .NET backends and iOS apps for retail, e-commerce and loyalty platforms, and I ship my own apps on the App Store.
 
-<p align="left"> <a href="https://twitter.com/vakidev" target="blank"><img src="https://img.shields.io/twitter/follow/vakidev?logo=twitter&style=for-the-badge" alt="vakidev" /></a> </p>
+- **At work:** event-driven .NET 10 microservices on Clean Architecture (MassTransit, RabbitMQ, PostgreSQL, Redis, gRPC) and Swift/UIKit apps for brands in Türkiye and the UK.
+- **On my own:** consumer apps built end to end, from the mobile client and the backend to payments and the App Store release.
+- **Lately:** AI-assisted engineering with Claude Code: skills, subagents and hooks that bring a team's conventions into everyday work.
 
-- 💼 I'm working as a Software Developer in Loodos
+### Apps I've shipped
 
-- 📝 I regularly write articles on [blog.sametirkoren.com.tr](blog.sametirkoren.com.tr)
+<table>
+  <tr>
+    <td width="72" align="center"><img src="assets/anibito.png" width="56" height="56" alt="Anibito app icon"></td>
+    <td><b><a href="https://apps.apple.com/app/id6808904907">Anibito</a></b><br>Anime and manga tracker with a broadcast calendar in your own time zone and episode reminders. <a href="https://anibito.app">anibito.app</a></td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/deryas-recipes.png" width="56" height="56" alt="Derya's Turkish Recipes app icon"></td>
+    <td><b><a href="https://apps.apple.com/app/id6763725186">Derya's Turkish Recipes</a></b><br>460+ Turkish home cooking recipes with step-by-step cook mode and a dinner suggestion every evening.</td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/careershot.png" width="56" height="56" alt="CareerShot app icon"></td>
+    <td><b><a href="https://apps.apple.com/app/id6755083759">CareerShot</a></b><br>Professional AI headshots from a single selfie, in 79 styles.</td>
+  </tr>
+</table>
 
-- 📫 How to reach me **sametirkoren@gmail.com**
+### Open source
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/vakidev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vakidev" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sametirkoren" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sametirkoren" height="30" width="40" /></a>
-<a href="https://medium.com/@sametirkoren" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@sametirkoren" height="30" width="40" /></a>
-</p>
+- **[consul-guardian](https://github.com/sametirkoren/consul-guardian)**: backup, Git-based version history, drift detection and point-in-time restore for Consul KV, with a web dashboard. Go, React.
+- **[pharmacy-scraper](https://github.com/sametirkoren/pharmacy-scraper)**: collects on-duty pharmacy data for every province in Türkiye once a day, stores it in PostgreSQL and caches it per city in Redis. Python.
+- **[pharmacy-on-duty](https://github.com/sametirkoren/pharmacy-on-duty)**: finds the nearest on-duty pharmacy on a map, with directions and PWA support. Next.js, Leaflet.
+- **[PRismAI](https://github.com/sametirkoren/PRismAI)**: AI code review for GitHub pull requests that posts its comments and labels back to the PR. Next.js, Claude.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.11ty.dev/" target="_blank"> <img src="https://gist.githubusercontent.com/vivek32ta/c7f7bf583c1fb1c58d89301ea40f37fd/raw/f4c85cce5790758286b8f155ef9a177710b995df/11ty.svg" alt="11ty" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sametirkoren&show_icons=true&locale=en&layout=compact" alt="sametirkoren" /></p>
+- **Backend:** C#, .NET, ASP.NET Core, EF Core, MassTransit, Hangfire, gRPC, Go, Java / Spring Boot
+- **Data & messaging:** PostgreSQL, Redis, MongoDB, Elasticsearch, RabbitMQ, AWS SNS/SQS
+- **Mobile:** Swift, UIKit, SwiftUI, React Native, Expo
+- **Infrastructure:** Docker, Kubernetes, AWS, Cloudflare, Consul, OpenTelemetry
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sametirkoren&show_icons=true&locale=en" alt="sametirkoren" /></p>
+### Contact
 
-
-
-
+[LinkedIn](https://www.linkedin.com/in/sametirkoren) · [X](https://x.com/sametirkoren) · [sametirkoren@gmail.com](mailto:sametirkoren@gmail.com)
