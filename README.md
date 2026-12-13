@@ -28,7 +28,6 @@ Senior Software Developer at [Loodos](https://github.com/loodos) in Istanbul. I 
 - **[consul-guardian](https://github.com/sametirkoren/consul-guardian)**: backup, Git-based version history, drift detection and point-in-time restore for Consul KV, with a web dashboard. Go, React.
 - **[pharmacy-scraper](https://github.com/sametirkoren/pharmacy-scraper)**: collects on-duty pharmacy data for every province in Türkiye once a day, stores it in PostgreSQL and caches it per city in Redis. Python.
 - **[pharmacy-on-duty](https://github.com/sametirkoren/pharmacy-on-duty)**: finds the nearest on-duty pharmacy on a map, with directions and PWA support. Next.js, Leaflet.
-- **[PRismAI](https://github.com/sametirkoren/PRismAI)**: AI code review for GitHub pull requests that posts its comments and labels back to the PR. Next.js, Claude.
 
 ### Stack
 
