@@ -22,7 +22,7 @@ Senior Software Developer at [Loodos](https://github.com/loodos) in Istanbul. I 
     <td><b><a href="https://apps.apple.com/app/id6755083759">CareerShot</a></b><br>Professional AI headshots from a single selfie, in 79 styles.</td>
   </tr>
   <tr>
-    <td width="72" align="center"><img src="assets/uzaktancalis.png" width="56" height="56" alt="Uzaktan Çalış icon"></td>
+    <td width="72" align="center"><img src="assets/uzaktancalis-icon.png" width="56" height="56" alt="Uzaktan Çalış icon"></td>
     <td><b><a href="https://uzaktancalis.app">Uzaktan Çalış</a></b><br>Guide to cafés, libraries and coworking spaces in Istanbul and İzmir that are good for working, with Wi-Fi, power outlets and noise level for each. Web app.</td>
   </tr>
 </table>
